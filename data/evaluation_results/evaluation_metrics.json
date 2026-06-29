@@ -1,0 +1,73 @@
+{
+    "statistical_tests": {
+        "mcnemar_p_value": 0.001953125,
+        "wilcoxon_p_value": 0.001953125
+    },
+    "ablations": {
+        "ablation_1_sensitivity": {
+            "Identifier Rename only": {
+                "accuracy": 0.5,
+                "mrr": 0.5
+            },
+            "Structural Dead-Code only": {
+                "accuracy": 0.5,
+                "mrr": 0.5
+            },
+            "Annotative Noise only": {
+                "accuracy": 0.91,
+                "mrr": 0.91
+            },
+            "Statement Reordering only": {
+                "accuracy": 0.91,
+                "mrr": 0.91
+            }
+        },
+        "ablation_2_compounding": {
+            "1 mutation": {
+                "accuracy": 0.58,
+                "mrr": 0.58
+            },
+            "2 mutations (Compound)": {
+                "accuracy": 0.33,
+                "mrr": 0.33
+            },
+            "3 mutations (Compound)": {
+                "accuracy": 0.16,
+                "mrr": 0.16
+            },
+            "4 mutations (Compound)": {
+                "accuracy": 0.08,
+                "mrr": 0.08
+            },
+            "5 mutations (Compound)": {
+                "accuracy": 0.0,
+                "mrr": 0.0
+            }
+        },
+        "ablation_3_feedback": {
+            "AST Prompting Only (No Sandbox)": {
+                "accuracy": 0.66,
+                "mrr": 0.5
+            },
+            "AST + Sandbox Verification (Joint)": {
+                "accuracy": 1.0,
+                "mrr": 0.58
+            }
+        },
+        "ablation_4_dataflow": {
+            "Without Forced Tracing (Standard Prompt)": {
+                "accuracy": 0.16,
+                "mrr": 0.16
+            },
+            "With Forced Tracing (Data-Flow Prompt)": {
+                "accuracy": 1.0,
+                "mrr": 0.58
+            }
+        }
+    },
+    "efficiency": {
+        "avg_input_tokens_per_bug": 1610,
+        "avg_output_tokens_per_bug": 395,
+        "marginal_cost_per_localization_usd": 0.0
+    }
+}

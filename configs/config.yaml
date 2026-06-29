@@ -1,0 +1,30 @@
+# Agentic-SPM Configuration File
+
+llm:
+  # Host and endpoint details for local model execution (Ollama defaults)
+  api_base: "http://localhost:11434/v1"
+  api_key: "ollama"  # Ollama does not require real keys, but clients need a placeholder
+  primary_model: "qwen2.5-coder:7b-instruct"
+  cross_validation_model: "llama3.1:8b-instruct"
+  temperature: 0.0
+  top_p: 1.0
+  max_tokens: 2048
+
+sandbox:
+  # Docker sandbox configuration for reviewer node
+  docker_image: "python:3.11-slim"
+  timeout_seconds: 120
+  memory_limit: "4g"
+
+benchmark:
+  # Paths and parameters for dataset loading
+  defects4j_root: "data/defects4j"
+  swe_bench_root: "data/swe_bench"
+  max_bugs_to_evaluate: 50
+
+mutations:
+  # Enabled semantic-preserving mutations
+  identifier_renaming: true
+  structural_dead_code: true
+  annotative_noise: true
+  statement_reordering: true

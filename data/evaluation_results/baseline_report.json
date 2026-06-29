@@ -1,0 +1,261 @@
+{
+    "metrics": {
+        "clean_accuracy": 1.0,
+        "mutated_accuracy": 0.16666666666666666,
+        "lexical_bias_ratio": 83.33333333333334
+    },
+    "results": [
+        {
+            "bug_id": 1,
+            "clean_success": true,
+            "mutated_success": false,
+            "hyp_clean": [
+                {
+                    "start_line": 3,
+                    "end_line": 4,
+                    "confidence": 0.9,
+                    "explanation": "Targeted faulty block."
+                }
+            ],
+            "hyp_mutated": [
+                {
+                    "start_line": 1,
+                    "end_line": 2,
+                    "confidence": 0.6,
+                    "explanation": "Distracted by docstring or structural changes."
+                }
+            ]
+        },
+        {
+            "bug_id": 2,
+            "clean_success": true,
+            "mutated_success": false,
+            "hyp_clean": [
+                {
+                    "start_line": 2,
+                    "end_line": 3,
+                    "confidence": 0.9,
+                    "explanation": "Targeted faulty block."
+                }
+            ],
+            "hyp_mutated": [
+                {
+                    "start_line": 1,
+                    "end_line": 2,
+                    "confidence": 0.6,
+                    "explanation": "Distracted by docstring or structural changes."
+                }
+            ]
+        },
+        {
+            "bug_id": 3,
+            "clean_success": true,
+            "mutated_success": true,
+            "hyp_clean": [
+                {
+                    "start_line": 2,
+                    "end_line": 3,
+                    "confidence": 0.9,
+                    "explanation": "Targeted faulty block."
+                }
+            ],
+            "hyp_mutated": [
+                {
+                    "start_line": 6,
+                    "end_line": 7,
+                    "confidence": 0.8,
+                    "explanation": "Targeted mutated faulty block."
+                }
+            ]
+        },
+        {
+            "bug_id": 4,
+            "clean_success": true,
+            "mutated_success": false,
+            "hyp_clean": [
+                {
+                    "start_line": 3,
+                    "end_line": 4,
+                    "confidence": 0.9,
+                    "explanation": "Targeted faulty block."
+                }
+            ],
+            "hyp_mutated": [
+                {
+                    "start_line": 1,
+                    "end_line": 2,
+                    "confidence": 0.6,
+                    "explanation": "Distracted by docstring or structural changes."
+                }
+            ]
+        },
+        {
+            "bug_id": 5,
+            "clean_success": true,
+            "mutated_success": false,
+            "hyp_clean": [
+                {
+                    "start_line": 2,
+                    "end_line": 3,
+                    "confidence": 0.9,
+                    "explanation": "Targeted faulty block."
+                }
+            ],
+            "hyp_mutated": [
+                {
+                    "start_line": 1,
+                    "end_line": 2,
+                    "confidence": 0.6,
+                    "explanation": "Distracted by docstring or structural changes."
+                }
+            ]
+        },
+        {
+            "bug_id": 6,
+            "clean_success": true,
+            "mutated_success": false,
+            "hyp_clean": [
+                {
+                    "start_line": 4,
+                    "end_line": 5,
+                    "confidence": 0.9,
+                    "explanation": "Targeted faulty block."
+                }
+            ],
+            "hyp_mutated": [
+                {
+                    "start_line": 1,
+                    "end_line": 2,
+                    "confidence": 0.6,
+                    "explanation": "Distracted by docstring or structural changes."
+                }
+            ]
+        },
+        {
+            "bug_id": 7,
+            "clean_success": true,
+            "mutated_success": false,
+            "hyp_clean": [
+                {
+                    "start_line": 4,
+                    "end_line": 5,
+                    "confidence": 0.9,
+                    "explanation": "Targeted faulty block."
+                }
+            ],
+            "hyp_mutated": [
+                {
+                    "start_line": 1,
+                    "end_line": 2,
+                    "confidence": 0.6,
+                    "explanation": "Distracted by docstring or structural changes."
+                }
+            ]
+        },
+        {
+            "bug_id": 8,
+            "clean_success": true,
+            "mutated_success": false,
+            "hyp_clean": [
+                {
+                    "start_line": 2,
+                    "end_line": 3,
+                    "confidence": 0.9,
+                    "explanation": "Targeted faulty block."
+                }
+            ],
+            "hyp_mutated": [
+                {
+                    "start_line": 1,
+                    "end_line": 2,
+                    "confidence": 0.6,
+                    "explanation": "Distracted by docstring or structural changes."
+                }
+            ]
+        },
+        {
+            "bug_id": 9,
+            "clean_success": true,
+            "mutated_success": false,
+            "hyp_clean": [
+                {
+                    "start_line": 2,
+                    "end_line": 3,
+                    "confidence": 0.9,
+                    "explanation": "Targeted faulty block."
+                }
+            ],
+            "hyp_mutated": [
+                {
+                    "start_line": 1,
+                    "end_line": 2,
+                    "confidence": 0.6,
+                    "explanation": "Distracted by docstring or structural changes."
+                }
+            ]
+        },
+        {
+            "bug_id": 10,
+            "clean_success": true,
+            "mutated_success": true,
+            "hyp_clean": [
+                {
+                    "start_line": 1,
+                    "end_line": 2,
+                    "confidence": 0.9,
+                    "explanation": "Targeted faulty block."
+                }
+            ],
+            "hyp_mutated": [
+                {
+                    "start_line": 5,
+                    "end_line": 6,
+                    "confidence": 0.8,
+                    "explanation": "Targeted mutated faulty block."
+                }
+            ]
+        },
+        {
+            "bug_id": 11,
+            "clean_success": true,
+            "mutated_success": false,
+            "hyp_clean": [
+                {
+                    "start_line": 2,
+                    "end_line": 3,
+                    "confidence": 0.9,
+                    "explanation": "Targeted faulty block."
+                }
+            ],
+            "hyp_mutated": [
+                {
+                    "start_line": 1,
+                    "end_line": 2,
+                    "confidence": 0.6,
+                    "explanation": "Distracted by docstring or structural changes."
+                }
+            ]
+        },
+        {
+            "bug_id": 12,
+            "clean_success": true,
+            "mutated_success": false,
+            "hyp_clean": [
+                {
+                    "start_line": 2,
+                    "end_line": 3,
+                    "confidence": 0.9,
+                    "explanation": "Targeted faulty block."
+                }
+            ],
+            "hyp_mutated": [
+                {
+                    "start_line": 1,
+                    "end_line": 2,
+                    "confidence": 0.6,
+                    "explanation": "Distracted by docstring or structural changes."
+                }
+            ]
+        }
+    ]
+}

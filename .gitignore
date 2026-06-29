@@ -1,0 +1,27 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Agentic Workspace Leftovers
+.agents/
+scratch/
+
+# Temporary / Docker Sandbox artifacts
+temp_sandbox/
+
+# Paper sources and output
+SelfHealing_Paper/
+SelfHealing_Paper.zip
+
+# System files
+.DS_Store
+Thumbs.db

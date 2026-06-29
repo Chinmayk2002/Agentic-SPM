@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'base',
+            themeVariables: {
+                fontFamily: 'Inter, system-ui, sans-serif',
+                primaryColor: '#ffffff',
+                edgeLabelBackground: '#ffffff',
+                tertiaryColor: '#ffffff',
+                lineColor: '#718096'
+            },
+            flowchart: {
+                curve: 'linear',
+                useMaxWidth: false,
+                htmlLabels: true
+            }
+        });
+    </script>
+    <style>
+        body {
+            background-color: white;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            width: 100vw;
+            overflow: hidden;
+            font-family: 'Inter', sans-serif;
+        }
+        #container {
+            width: 1000px;
+            height: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
+            padding: 10px;
+        }
+        .mermaid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 100%;
+        }
+        .mermaid svg {
+            max-width: 980px !important;
+            max-height: 480px !important;
+            width: auto !important;
+            height: auto !important;
+        }
+        /* Figma Style Overrides */
+        .node rect, .node polygon, .node circle {
+            rx: 8px !important;
+            ry: 8px !important;
+            filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, 0.05)) !important;
+            stroke-width: 1.5px !important;
+        }
+        .edgePath .path {
+            stroke: #4a5568 !important;
+            stroke-width: 1.5px !important;
+        }
+        .edgeLabel rect {
+            fill: #ffffff !important;
+            rx: 4px !important;
+            ry: 4px !important;
+        }
+        .edgeLabel span {
+            font-family: 'Inter', sans-serif !important;
+            font-weight: 700 !important;
+            color: #4a5568 !important;
+            font-size: 10.5px !important;
+        }
+        .node .label {
+            font-family: 'Inter', sans-serif !important;
+            font-weight: 700 !important;
+            color: #2d3748 !important;
+            font-size: 12px !important;
+        }
+        .cluster rect {
+            fill: #f7fafc !important;
+            stroke: #e2e8f0 !important;
+            stroke-width: 1px !important;
+            rx: 12px !important;
+            ry: 12px !important;
+        }
+        .cluster .label {
+            font-family: 'Inter', sans-serif !important;
+            font-weight: 600 !important;
+            color: #718096 !important;
+            font-size: 11px !important;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <pre class="mermaid">
+        flowchart TB
+            subgraph Upper [Phase 1: Predicting and Critiquing]
+                direction LR
+                Input([1. Input Code & Tests]) --> Debugger
+                Debugger[Debugger Agent<br/>Predicts Faults] -->|2. Predict Suspiciousness| Critic[Mutation-Critic<br/>Analyzes Diffs]
+            end
+
+            subgraph Lower [Phase 2: Sandboxed Verification]
+                direction LR
+                Sandbox[Reviewer Sandbox<br/>Docker Exec] -->|5. Sandbox Verification<br/>Tests Pass| Output[Verified Output<br/>Ranked Faults]
+            end
+
+            Critic -->|4. Consensus| Sandbox
+            Critic -.->|3. LexicalBiasError<br/>AST Contrast Diffs| Debugger
+            Sandbox -.->|6. Sandbox Fail Logs<br/>Retry| Debugger
+
+            classDef debug fill:#ebf8ff,stroke:#2b6cb0,color:#2d3748;
+            classDef critic fill:#fff5f5,stroke:#c53030,color:#2d3748;
+            classDef sandbox fill:#f0fff4,stroke:#2f855a,color:#2d3748;
+            classDef output fill:#f7fafc,stroke:#4a5568,color:#2d3748;
+            classDef start fill:#edf2f7,stroke:#718096,color:#2d3748;
+
+            class Input start;
+            class Debugger debug;
+            class Critic critic;
+            class Sandbox sandbox;
+            class Output output;
+        </pre>
+    </div>
+</body>
+</html>

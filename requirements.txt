@@ -1,0 +1,8 @@
+# Project Dependencies for Agentic-SPM
+langgraph>=0.0.1
+langchain-core>=0.1.0
+langchain-community>=0.0.10
+openai>=1.0.0
+docker>=6.1.0
+pyyaml>=6.0.1
+pytest>=7.0.0
